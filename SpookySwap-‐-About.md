@@ -1,0 +1,1 @@
+# [spookyswap](https://spookyswap.io) - Exchange on fantom network. Swap, bridge, stake and more on [spookyswap](https://spookyswap.io)
